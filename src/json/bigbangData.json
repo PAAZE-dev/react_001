@@ -1,0 +1,37 @@
+{
+  "result": [
+    {
+      "title": "지드래곤 (G-DRAGON)",
+      "nameKo": "지드래곤",
+      "nameEn": "G-DRAGON",
+      "birthYear": 1988,
+      "content": "BIGBANG의 리더이자 래퍼·싱어송라이터. 그룹 음악과 솔로 활동을 이어가고 있다.",
+      "imgSrc": "https://upload.wikimedia.org/wikipedia/commons/2/21/G-Dragon_in_October_2025.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+      "photoCredit": "티비텐 TV10 · CC BY 4.0",
+      "SNS": "https://www.instagram.com/xxxibgdrgn/"
+    },
+    {
+      "title": "태양 (TAEYANG)",
+      "nameKo": "태양",
+      "nameEn": "TAEYANG",
+      "birthYear": 1988,
+      "content": "BIGBANG의 보컬리스트. 솔로 음악과 그룹 활동으로 무대를 이어가고 있다.",
+      "imgSrc": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Taeyang_-_MADE_THE_MOVIE_Premiere_%28cropped%29_%28cropped%29.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Taeyang_-_MADE_THE_MOVIE_Premiere_(cropped)_(cropped).jpg",
+      "photoCredit": "GOM · CC BY 4.0",
+      "SNS": "https://www.instagram.com/__youngbae__/"
+    },
+    {
+      "title": "대성 (DAESUNG)",
+      "nameKo": "대성",
+      "nameEn": "DAESUNG",
+      "birthYear": 1989,
+      "content": "BIGBANG의 보컬리스트. 솔로 공연과 그룹 활동을 이어가고 있다.",
+      "imgSrc": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Daesung_-_MADE_THE_MOVIE_Premiere_%28cropped%29.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Daesung_-_MADE_THE_MOVIE_Premiere_(cropped).jpg",
+      "photoCredit": "GOM · CC BY 4.0",
+      "SNS": "https://www.instagram.com/d_lable_official/"
+    }
+  ]
+}

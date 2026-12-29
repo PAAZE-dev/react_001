@@ -1,0 +1,338 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Malgun Gothic', sans-serif;
+}
+
+.click-game {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 38px 20px 56px;
+  color: #f8fafc;
+  background:
+    linear-gradient(125deg, rgba(8, 11, 24, .82), rgba(18, 10, 28, .68)),
+    url('/arcade-bg.jpg') center / cover no-repeat,
+    #0b1020;
+}
+
+.game-card {
+  width: min(100%, 580px);
+  padding: clamp(28px, 5vw, 48px);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, .16);
+  border-radius: 28px;
+  background: rgba(12, 19, 35, .85);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .5), inset 0 1px rgba(255, 255, 255, .08);
+  backdrop-filter: blur(12px);
+}
+
+.game-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #fda4af;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .24em;
+}
+
+.game-card h1 {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 38px);
+  line-height: 1.25;
+  letter-spacing: -.05em;
+}
+
+.game-description {
+  margin: 14px 0 20px;
+  color: #aab5c9;
+  font-size: 16px;
+}
+
+.meter-shell {
+  width: min(100%, 420px);
+  margin: 32px auto 38px;
+  padding: 18px;
+  border: 1px solid #c6cbd2;
+  border-radius: 22px;
+  color: #192131;
+  background: linear-gradient(160deg, #e9edf0, #89929d 40%, #d5d9dd 75%, #646d77);
+  box-shadow: inset 0 2px 3px #fff9, inset 0 -5px 9px #1b243555, 0 18px 32px #0008;
+}
+
+.meter-shell-top,
+.meter-shell-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .16em;
+  text-shadow: 0 1px #ffffffb0;
+}
+
+.meter-shell-top {
+  margin-bottom: 13px;
+}
+
+.meter-shell-bottom {
+  padding: 11px 7px 0;
+}
+
+.meter-bolt {
+  width: 13px;
+  height: 13px;
+  border: 2px solid #7c8792;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f8fafc, #7c8792);
+  box-shadow: inset 0 1px 2px #0005, 0 1px #fff;
+}
+
+.meter-window {
+  position: relative;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  width: 100%;
+  padding: 7px;
+  overflow: hidden;
+  border: 5px solid #303945;
+  border-radius: 12px;
+  background: #080c13;
+  box-shadow: inset 0 5px 15px #000, 0 1px 2px #fff9;
+}
+
+.meter-window::after {
+  position: absolute;
+  z-index: 2;
+  inset: 4px;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, #000b, transparent 32%, #ffffff12 50%, transparent 65%, #000d);
+  pointer-events: none;
+  content: '';
+}
+
+.meter-drum {
+  position: relative;
+  flex: 0 1 68px;
+  width: 68px;
+  height: 88px;
+  overflow: hidden;
+  perspective: 420px;
+  border-right: 1px solid #ffffff33;
+  border-left: 1px solid #000;
+  border-radius: 4px;
+  background: #141b26;
+}
+
+.meter-drum-wheel {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform .48s cubic-bezier(.25, .8, .2, 1);
+}
+
+.meter-drum-face {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 54px;
+  margin-top: -27px;
+  color: #f5f7fb;
+  background: linear-gradient(to bottom, #263244, #0e1724 35%, #101a28 65%, #273143);
+  backface-visibility: hidden;
+  font-family: 'Courier New', monospace;
+  font-size: clamp(34px, 7vw, 48px);
+  font-weight: 800;
+  line-height: 1;
+  text-shadow: 0 2px 2px #000;
+}
+
+.meter-drum-units .meter-drum-face {
+  color: #ff6b79;
+  background: linear-gradient(to bottom, #4c1e2c, #22101d 35%, #24121e 65%, #4c1e2c);
+}
+
+.click-button {
+  width: 120px;
+  height: 120px;
+  margin: 4px auto 0;
+  border: 7px solid #991b2b;
+  border-radius: 50%;
+  color: white;
+  background: radial-gradient(circle at 35% 25%, #ff7e88, #ef233c 55%, #b90f29);
+  box-shadow: 0 12px 0 #6f1624, 0 20px 28px rgba(0, 0, 0, .46), inset 0 4px 8px rgba(255, 255, 255, .35);
+  font: inherit;
+  font-size: 25px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.click-button:hover {
+  filter: brightness(1.08);
+}
+
+.click-button:active {
+  transform: translateY(8px);
+  box-shadow: 0 4px 0 #6f1624, 0 10px 18px rgba(0, 0, 0, .45);
+}
+
+.click-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 6px;
+}
+
+.game-hint {
+  margin: 26px 0 0;
+  color: #aab5c9;
+  font-size: 14px;
+}
+
+.photo-credit {
+  position: fixed;
+  right: 16px;
+  bottom: 12px;
+  color: rgba(255, 255, 255, .72);
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.photo-credit:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .click-game {
+    padding: 20px 14px 42px;
+  }
+
+  .game-card {
+    border-radius: 22px;
+  }
+
+  .meter-shell {
+    padding: 12px;
+  }
+
+  .meter-drum {
+    flex-basis: 54px;
+    height: 78px;
+  }
+
+  .click-button {
+    width: 104px;
+    height: 104px;
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meter-drum-wheel,
+  .click-button {
+    transition: none;
+  }
+}
+
+/*
+이전 Ex06 바늘식 계기판 스타일
+
+.gauge {
+  position: relative;
+  width: min(100%, 390px);
+  margin: 0 auto 8px;
+}
+
+.gauge-face {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.gauge-track,
+.gauge-progress {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 12;
+}
+
+.gauge-track {
+  stroke: #344057;
+}
+
+.gauge-progress {
+  stroke: url('#gauge-progress');
+  filter: drop-shadow(0 0 5px rgba(239, 35, 60, .6));
+}
+
+.gauge-tick {
+  stroke: #76849a;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.gauge-tick-major {
+  stroke: #d8e1ed;
+  stroke-width: 3;
+}
+
+.gauge-scale {
+  fill: #9daac0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.gauge-needle {
+  fill: #ff4b5f;
+  transform-origin: 160px 166px;
+  transition: transform .38s cubic-bezier(.2, .8, .2, 1);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .5));
+}
+
+.gauge-hub-outer {
+  fill: #e6eaf0;
+  stroke: #263144;
+  stroke-width: 5;
+}
+
+.gauge-hub-inner {
+  fill: #ef233c;
+}
+
+.gauge-readout {
+  position: absolute;
+  right: 0;
+  bottom: 5%;
+  left: 0;
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+}
+
+.gauge-readout span {
+  color: #aab5c9;
+  font-size: 14px;
+}
+
+.gauge-readout strong {
+  font-size: 42px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gauge-needle,
+  .click-button {
+    transition: none;
+  }
+}
+*/

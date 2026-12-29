@@ -1,0 +1,72 @@
+:root { font-family: Arial, 'Noto Sans KR', sans-serif; }
+body { margin: 0; }
+
+.weather-container {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 28px 16px;
+  background: #f6f5f6;
+  color: #070b16;
+}
+
+.weather-item {
+  box-sizing: border-box;
+  width: min(64vw, 620px, 100%);
+  min-width: min(320px, 100%);
+  min-height: 164px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 18px 15px;
+  border-radius: 11px;
+  background: linear-gradient(115deg, #a1c4fd 0%, #c2e9fb 100%);
+  text-align: center;
+}
+
+.weather-item.has-weather { min-height: 300px; }
+.weather-item > h1 { margin: 0; font-size: 18px; font-weight: 800; }
+
+.weather-data {
+  min-height: 70px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.weather-data img { display: block; width: 100px; height: 100px; object-fit: contain; }
+.weather-data h1 { margin: -4px 0 20px; font-size: 40px; font-weight: 900; line-height: 1; }
+.weather-data h3 { margin: 0 0 14px; font-size: 11px; font-weight: 800; }
+.weather-data h4 { margin: 0 0 5px; font-size: 11px; font-weight: 700; }
+.weather-message { margin: 8px; font-size: 14px; font-weight: 700; }
+.weather-error { color: #9a1d2b; }
+
+.weather-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; }
+.weather-buttons button {
+  min-width: 50px;
+  height: 25px;
+  padding: 0 10px;
+  border: 1px solid #dee3ed;
+  border-radius: 5px;
+  background: #f4f3f5;
+  color: #141923;
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+.weather-buttons button:hover, .weather-buttons button[aria-pressed='true'] { background: #fff; border-color: #789bd8; }
+.weather-buttons button:focus-visible, .weather-source a:focus-visible { outline: 2px solid #3565b5; outline-offset: 2px; }
+.weather-source { margin: 0; color: #707b8c; font-size: 11px; }
+.weather-source a { color: inherit; }
+
+@media (max-width: 600px) {
+  .weather-item { width: 100%; }
+  .weather-item.has-weather { min-height: 320px; }
+}

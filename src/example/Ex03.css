@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+}
+
+.icon-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  margin-top: 12px;
+  padding: 12px;
+  background: #1e1e1e;
+}
+
+.icon-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background: #252526;
+  cursor: pointer;
+}
+
+.icon-button img {
+  width: 24px;
+  height: 24px;
+}
+
+.icon-button:hover {
+  background: #37373d;
+}
+
+.icon-button:focus-visible {
+  outline: 1px solid #007fd4;
+  outline-offset: 2px;
+}
