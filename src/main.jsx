@@ -8,11 +8,11 @@ const examples = Object.keys(exampleModules)
   .map((path) => path.split('/').at(-1).replace('.jsx', ''))
   .sort((left, right) => left.localeCompare(right, 'en', { numeric: true }))
 
-const selected = new URLSearchParams(window.location.search).get('example') || 'Ex07_01'
-const loadExample = exampleModules[`./example/${selected}.jsx`]
+const selected = new URLSearchParams(window.location.search).get('example') || 'Ex07'
+const loadExample = exampleModules['./example/' + selected + '.jsx']
 const Example = loadExample ? lazy(loadExample) : null
 
-document.title = Example ? `${selected} | React App` : '예제 선택 | React App'
+document.title = Example ? selected + ' | React App' : '예제 선택 | React App'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
